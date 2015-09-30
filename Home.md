@@ -1,7 +1,8 @@
-=Home=
+Home
+====
 Welcome to UWNRG's wiki on the control code. All features should be documented in here, as well as group standards.
 
-[[Coding%20Guidelines|Coding Guidelines]]
+[[Coding Guidelines|Coding Guidelines]]
 
 [[Important%20Info|Important Info]]
 
