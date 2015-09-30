@@ -4,15 +4,15 @@ Welcome to UWNRG's wiki on the control code. All features should be documented i
 
 [[Coding Guidelines|Coding Guidelines]]
 
-[[Important%20Info|Important Info]]
+[[Important Info|Important Info]]
 
-[[Git%20-%20UWNRG|Git Instructions]]
+[[Git UWNRG|Git Instructions]]
 
-[[Features%20Page|Features Table of Contents]]
+[[Features Page|Features Table of Contents]]
 
-[[Feature%20Template|Feature Template Page]]
+[[Feature Template|Feature Template Page]]
 
-[[Third%20Party%20Libraries|List of 3rd Party Software]]
+[[Third Party Libraries|List of 3rd Party Software]]
 
 [[Setting%20up%20Netduino%20Plus%202%20Code|Setting up Netduino Plus 2 Code]]
 
