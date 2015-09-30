@@ -1,0 +1,12 @@
+= A* =
+Basic path finding from one point to another. A description of the algorithm can be found at:
+
+http://en.wikipedia.org/wiki/A*
+
+== Design Choices ==
+
+* Diagonal movements are not allowed at the moment as they are not only not supported by the actuator control at the moment, but they complicate the algorithm more than was required for a base implementation.
+* The advanced corner finding algorithm implemented in the C# code was not implemented as it was not required in the base implementation.
+* Pathing is the facade being used for pathing algorithms
+* __direction_vectors was used to allow for the possible movements to be easily changed
+* properties were used so as to encourage using the getter and not setting the value

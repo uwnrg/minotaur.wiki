@@ -1,0 +1,11 @@
+= Pull Request Check-list =
+
+- code has been checked for formatting
+
+- code is being merged into the development branch
+
+- commit message mentions the issue number
+
+    https://confluence.atlassian.com/display/BITBUCKET/Automatically+Resolving+Issues+when+Users+Push+Code
+
+- branch is closed

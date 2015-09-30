@@ -1,0 +1,13 @@
+= Underlying Structure of Code =
+
+== UI - Facade ==
+There is a facade separating the UI from the control code. This means there will be absolutely no control logic in the UI files or the facade. This choice was made to enable switching the underlying control mode, while not having to worry about changing the UI.
+
+== Control Code - Strategy Pattern ==
+The movement control code was implemented with a strategy pattern structure. This decision was made to allow easy switching of the underlying movement controls at runtime.
+
+== Logging - Borg Design Pattern ==
+The Logging system was implemented using the Borg design pattern as outlined in http://code.activestate.com/recipes/66531-singleton-we-dont-need-no-stinkin-singleton-the-bo/ It was designed so it would be easy to call, with log.log_text(), and be easily changed without affecting code that calls it.
+
+== Modal Popups ==
+The windows in the UI are implemented as modal. None of the data is saved until the window is closed. This is because I was having problems overriding the escape button in the top right. I was able to capture the event, but not stop the propogation of the window being destroyed. This meant that if you hit the escape button, the popup wouldn't open with the content anymore, it would be empty. So I run and close in the open function; which means state changes will have to occur when the window is closed for easiest implementation sake.

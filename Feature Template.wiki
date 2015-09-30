@@ -1,0 +1,8 @@
+= NAME OF FEATURE =
+Description of feature. NAME OF FEATURE must be the only H1 header in the file.
+
+== KEY POINT ==
+USE CREOLE AS THE FORMATTING LANGUAGE
+
+=== SUB POINT ===
+Try and keep to using only H2 and H3 as H4 looks very much like normal text.

@@ -1,0 +1,16 @@
+= Coding Guidelines =
+
+== Imports ==
+
+You can only import modules (files). As an example:
+
+import x.y.z as z
+
+z.fcn()
+
+== Naming Conventions ==
+
+http://google-styleguide.googlecode.com/svn/trunk/pyguide.html#Naming
+
+== Everything Else ==
+http://www.python.org/dev/peps/pep-0008/

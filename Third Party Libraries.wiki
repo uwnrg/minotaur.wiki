@@ -1,0 +1,37 @@
+= Third Party Software =
+
+== pyserial ==
+
+Installation instructions: http://pyserial.sourceforge.net/pyserial.html#installation
+
+== pygtk ==
+
+When choosing packages to install, include Glade: http://www.pygtk.org/downloads.html
+
+== NumPy ==
+
+Ensure that you get the most recent version of NumPy for compatibility with OpenCV.
+
+http://www.scipy.org/scipylib/download.html
+
+== OpenCV-2.X.X ==
+
+API Documentation: http://docs.opencv.org/
+
+Installation Instructions: http://docs.opencv.org/doc/tutorials/introduction/windows_install/windows_install.html
+
+http://docs.opencv.org/trunk/doc/py_tutorials/py_setup/py_setup_in_windows/py_setup_in_windows.html
+
+== GStreamer-WinBuilds-GPL-x86-Beta04-0.10.7 and GStreamer-WinBuilds-SDK-GPL-x86-Beta04-0.10.7 ==
+
+**NOTE: Gstreamer is not necessary for the current build.**
+
+# To install .NET 2.0 (if required), do so in Control Panel -> Programs and Features -> Turn Windows features on or off
+# To configure GST for Python 2.7 instead of Python 2.6 (the default), followed instructions found at http://stackoverflow.com/questions/6907473/cannot-import-gst-in-python
+
+{%GSTREAMER%} is usually something like C:\Program Files\OSSBuild\GStreamer
+
+Go to {%GSTREAMER%}\v0.10.7\sdk\bindings\python\v2.7\lib and copy gstreamer-0.10 and site-packages to 
+{%GSTREAMER%}\v0.10.7\lib, replacing any existing files.
+
+Delete the file {%GSTREAMER%}\v0.10.7\lib\gstreamer-0.10\libgstpython-v2.6.dll

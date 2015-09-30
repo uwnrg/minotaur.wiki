@@ -1,0 +1,19 @@
+= Actuator Control =
+Interfacing with the linear stage actuators through usb.
+
+== Important Information ==
+*Since a lazy load system was used, all setting access must be done through the getter and setter. New settings to be controlled can be added in the _SETTINGS constant in Actuators
+
+== Capabilities ==
+* Single axis of movement at a time
+* Can change the comport being connected over
+* Can switch which actuator deals with which axis
+* Able to increase and decrease sensitivity of key movement
+* Automatically determine how many actuators are attached
+* Reset all the actuator settings and re-initialize
+
+== Problems ==
+* Stutter step in movement
+* Can't move diagonally (possible but was not implemented)
+* Cannot remove actuator mid usage (design decision)
+* Cannot do manual control on the actuators through their knob as it will screw up the output buffer
