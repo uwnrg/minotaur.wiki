@@ -4,9 +4,18 @@
 
 Installation instructions: http://pyserial.sourceforge.net/pyserial.html#installation
 
+Mac: Download .tar.gz from here (https://pypi.python.org/pypi/pyserial), cd to the file and type in terminal:
+{{{
+#!bash
+tar -xzf pyserial-2.7.tar.gz 
+sudo python setup.py install
+}}}
+
 == pygtk ==
 
 When choosing packages to install, include Glade: http://www.pygtk.org/downloads.html
+
+Mac: Download and install package from here: http://sourceforge.net/projects/zero-install/files/PyGTK/2.24.0/
 
 == NumPy ==
 
@@ -19,6 +28,8 @@ http://www.scipy.org/scipylib/download.html
 API Documentation: http://docs.opencv.org/
 
 Installation Instructions: http://docs.opencv.org/doc/tutorials/introduction/windows_install/windows_install.html
+
+Mac instructions: http://www.learnopencv.com/install-opencv-3-on-yosemite-osx-10-10-x/ (Follow the instructions for OpenCV 2 on MacOSX)
 
 http://docs.opencv.org/trunk/doc/py_tutorials/py_setup/py_setup_in_windows/py_setup_in_windows.html
 
