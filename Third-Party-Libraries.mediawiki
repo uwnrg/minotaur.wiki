@@ -1,3 +1,14 @@
+= Testing =
+When installing, sometimes trying to run <code>python main.py</code> to see if everything works can get really annoying. <br/>
+In those cases run Python either in the console or through terminal (just type <code>python</code>) then try to import dependencies:<br/>
+<code>import serial</code><br/>
+<code>import pygtk</code><br/>
+<code>import numpy</code><br/>
+<code>import cv2</code><br/>
+
+If terminal doesn't yell at you after all this, then you're good to go!
+
+
 = Third Party Software =
 
 == pyserial ==
@@ -29,9 +40,8 @@ API Documentation: http://docs.opencv.org/
 
 Installation Instructions: http://docs.opencv.org/doc/tutorials/introduction/windows_install/windows_install.html
 
-Mac instructions: http://www.learnopencv.com/install-opencv-3-on-yosemite-osx-10-10-x/ (Follow the instructions for OpenCV 2 on MacOSX)
-
-http://docs.opencv.org/trunk/doc/py_tutorials/py_setup/py_setup_in_windows/py_setup_in_windows.html
+Mac instructions: https://jjyap.wordpress.com/2014/05/24/installing-opencv-2-4-9-on-mac-osx-with-python-support/
+*Note: If you are having trouble after this, try removing the symlink files.
 
 == GStreamer-WinBuilds-GPL-x86-Beta04-0.10.7 and GStreamer-WinBuilds-SDK-GPL-x86-Beta04-0.10.7 ==
 
