@@ -12,7 +12,7 @@ If one of these aren't importing, and you can find the files in <code>/usr/local
 2. <code>open .bash_profile</code><br/>
 3. Check your PYTHONPATH, and if it exists. If it does check if it's pointing to that director. If not, make it.<br/>
 4. Copy this into it:<br/>
-<code>PYTHONPATH="$PATH:/usr/local/lib/python2.7/site-packages"</code>or wherever your module directory is.<br/>
+<code>PYTHONPATH="$PATH:/usr/local/lib/python2.7/site-packages"</code>(or wherever your module directory is)<br/>
 <code>export PYTHONPATH</code><br/>
 5. Try again
 
