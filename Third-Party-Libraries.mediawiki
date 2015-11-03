@@ -7,6 +7,14 @@ In those cases run Python either in the console or through terminal (just type <
 <code>import cv2</code><br/>
 
 If terminal doesn't yell at you after all this, then you're good to go!
+If one of these aren't importing, and you can find the files in <code>/usr/local/lib/python2.7/site-packages</code>, then do the following:<br/>
+1. Open terminal<br/>
+2. <code>open .bash_profile</code><br/>
+3. Check your PYTHONPATH, and if it exists. If it does check if it's pointing to that director. If not, make it.<br/>
+4. Copy this into it:<br/>
+<code>PYTHONPATH="$PATH:/usr/local/lib/python2.7/site-packages"</code>or wherever your module directory is.<br/>
+<code>export PYTHONPATH</code><br/>
+5. Try again
 
 
 = Third Party Software =
@@ -41,7 +49,6 @@ API Documentation: http://docs.opencv.org/
 Installation Instructions: http://docs.opencv.org/doc/tutorials/introduction/windows_install/windows_install.html
 
 Mac instructions: https://jjyap.wordpress.com/2014/05/24/installing-opencv-2-4-9-on-mac-osx-with-python-support/
-*Note: If you are having trouble after this, try removing the symlink files.
 
 == GStreamer-WinBuilds-GPL-x86-Beta04-0.10.7 and GStreamer-WinBuilds-SDK-GPL-x86-Beta04-0.10.7 ==
 
